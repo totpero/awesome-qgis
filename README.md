@@ -82,6 +82,7 @@ QGIS is a free, open-source, cross-platform geographic information system used f
 - [Freehand Raster Georeferencer](https://plugins.qgis.org/plugins/FreehandRasterGeoreferencer/) - Interactive raster georeferencing by dragging and scaling.
 - [AI Segmentation by TerraLab](https://plugins.qgis.org/plugins/AI_Segmentation/) - Point-and-click AI segmentation of buildings, trees and any object into vector polygons, with a free local mode.
 - [AI Edit by TerraLab](https://plugins.qgis.org/plugins/AI_Edit/) - Edit aerial and satellite imagery from a text prompt: land cover, building extraction, object removal, flood simulation. Georeferenced output.
+- [Mapdex for QGIS](https://plugins.qgis.org/plugins/mapdex/) - Sends scanned maps and plan PDFs to the Mapdex service to be georeferenced and loads the placed GeoTIFF back into QGIS.
 
 ### Symbology and Cartography
 
